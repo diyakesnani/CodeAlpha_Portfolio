@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diya | Frontend Developer</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div id="particles"></div>
+
+<header>
+  <nav>
+    <h2 class="logo">Diya.dev</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+  <div class="hero-box">
+    <h1>Hi, I'm <span>Diya</span></h1>
+
+    <h2>
+      <span id="typed"></span>
+    </h2>
+
+    <p>BScS Student (2024 - 2028) | Frontend Developer</p>
+
+    <a href="resume.pdf" class="btn">Download Resume</a>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section glass">
+  <h2>About Me</h2>
+  <p>
+    I am Diya, a passionate Frontend Developer and Computer Science student (2024–2028).
+    I specialize in building modern, responsive and interactive web applications using HTML, CSS, JavaScript and Java Swing.
+    I love UI/UX design and creating smooth user experiences with animations and clean design systems.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="bar"><div style="width:95%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Java (Swing)</p>
+    <div class="bar"><div style="width:80%"></div></div>
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section glass">
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <div class="card" onclick="openProject('calc')">
+      Calculator App
+    </div>
+
+    <div class="card" onclick="openProject('portfolio')">
+      Portfolio Website
+    </div>
+
+    <div class="card" onclick="openProject('quiz')">
+      Java Quiz App
+    </div>
+
+    <div class="card" onclick="openProject('travel')">
+      Travel Booking UI
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section glass">
+  <h2>Contact Me</h2>
+  <p>Email: diya.dev@gmail.com</p>
+  <p>Frontend Developer | Open for Internships</p>
+</section>
+
+<!-- MODAL -->
+<div id="modal">
+  <div class="modal-box">
+    <span onclick="closeProject()">&times;</span>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+</body>
+</html>

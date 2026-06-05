@@ -1,0 +1,158 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#0a0f1c;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* PARTICLES */
+#particles{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+/* NAV */
+header{
+  position:fixed;
+  width:100%;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  padding:15px 40px;
+  z-index:1000;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+nav a:hover{
+  color:#00d4ff;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero-box h1 span{
+  color:#00d4ff;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 20px;
+  background:#00d4ff;
+  color:black;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+/* GLASS SECTION */
+.section{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.glass{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  margin:50px;
+  border-radius:15px;
+}
+
+/* SKILLS */
+.skill{
+  width:60%;
+  margin:10px auto;
+  text-align:left;
+}
+
+.bar{
+  width:100%;
+  height:10px;
+  background:#222;
+  border-radius:20px;
+}
+
+.bar div{
+  height:10px;
+  background:#00d4ff;
+  border-radius:20px;
+}
+
+/* PROJECT GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  padding:20px;
+  background:rgba(255,255,255,0.08);
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px #00d4ff;
+}
+
+/* MODAL */
+#modal{
+  display:none;
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  top:0;
+}
+
+.modal-box{
+  width:50%;
+  margin:10% auto;
+  background:#111;
+  padding:30px;
+  border-radius:10px;
+  position:relative;
+}
+
+.modal-box span{
+  position:absolute;
+  right:15px;
+  top:10px;
+  cursor:pointer;
+  font-size:25px;
+}
